@@ -10,6 +10,8 @@ The public waste family is three repos: statewide parent `indiana_retrac_last_ye
 
 Contestant is last year, same quarter. Bar is origin population over great-circle miles, J from train-era MSW receivers. Origin population cancels. Confirmation 2025 is out of train and out of J. The science lock is the public IDEM quarterly XLSX, not `app.re-trac.com`. Empty XLSX, unmatched origin county, missing facility coordinates, or wrong XLSX SHA stop (`run_live.py` exit 2). Stage 0 fixture before live. Two figures.
 
+Measured quantities at or above 1,000 take thousands separators (tons, RMSE, cell counts, row counts). Identifiers do not: SHAs, facility IDs (`49-01`), years (`2024`), gist ids. JSON stays raw. Do not overwrite `logs/in_live`.
+
 Do not start inbound-host in this tree. That sequel is receiving facility × origin × quarter after this lock exists.
 
 `mswforge/` is the GraphForge pin. It refuses: Stage 0 missing before live; two answers averaged; README missing MSW share and parent cell-win disappearance; restamp of `5800fc3`; overwrite of frozen `logs/in_live`; claim bans (casualties, climate attribution, population-at-risk, logistics optimized, truck routing, next-year Gibson total). Fixture RMSE and figure styling stay on pytest and vbd_gate.

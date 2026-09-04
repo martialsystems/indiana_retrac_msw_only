@@ -9,6 +9,7 @@ from typing import Any
 
 from msw.claims import scan_text
 from msw.config import PARENT_CITATION, PARENT_LOCK, REPO_ROOT
+from msw.qty import fmt_qty
 
 _CLAIM_FLAGS = (
     "casualty",
@@ -59,9 +60,9 @@ def parent_restamped(text: str, live: dict[str, Any] | None) -> bool:
     if PARENT_LOCK not in text:
         return True
     cite = PARENT_CITATION
-    if f"{cite['intersection_last_year_rmse']}" not in text:
+    if fmt_qty(cite["intersection_last_year_rmse"], ndigits=1) not in text:
         return True
-    if f"{cite['intersection_bar_rmse']}" not in text:
+    if fmt_qty(cite["intersection_bar_rmse"], ndigits=1) not in text:
         return True
     if live is not None and str(live.get("parent_lock") or "") not in ("", PARENT_LOCK):
         return True

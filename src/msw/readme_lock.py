@@ -6,7 +6,8 @@ from __future__ import annotations
 from typing import Any
 
 from msw.claims import scan_text
-from msw.config import GIBSON_LOCK, PARENT_LOCK, QUESTION, three_sentences
+from msw.config import GIBSON_LOCK, PARENT_CITATION, PARENT_LOCK, QUESTION, three_sentences
+from msw.qty import fmt_qty, unformatted_quantities
 from msw.win import cell_win_gone_pct
 
 
@@ -70,15 +71,21 @@ def check_readme(text: str, live: dict[str, Any], *, repo) -> list[str]:
     hold = live["holdout"]
     ly = hold["last_year"]["rmse_tons"]
     bar = hold["bar"]["rmse_tons"]
-    if f"{ly:.1f}" not in text or f"{bar:.1f}" not in text:
+    if fmt_qty(ly, ndigits=1) not in text or fmt_qty(bar, ndigits=1) not in text:
         errors.append("README missing JSON intersection RMSE")
     tot = hold["origin_total"]["last_year_rmse"]
-    if tot is not None and f"{tot:.1f}" not in text:
+    if tot is not None and fmt_qty(tot, ndigits=1) not in text:
         errors.append("README missing JSON origin-total RMSE")
-    if "6504.7" not in text or "16633.0" not in text:
+    cite = PARENT_CITATION
+    if fmt_qty(cite["intersection_last_year_rmse"], ndigits=1) not in text:
         errors.append("missing parent cell citation")
-    if "4370" not in text:
-        errors.append("missing parent n=4370")
+    if fmt_qty(cite["intersection_bar_rmse"], ndigits=1) not in text:
+        errors.append("missing parent cell citation")
+    if fmt_qty(cite["n_intersection"]) not in text:
+        errors.append("missing parent n")
+    bare = unformatted_quantities(text)
+    if bare:
+        errors.append(f"unformatted quantities {bare[:12]}")
     if ".venv/bin/python -m pytest" not in text:
         errors.append("missing venv pytest")
     if "mswforge/" not in text:

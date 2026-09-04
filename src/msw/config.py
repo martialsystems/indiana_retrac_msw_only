@@ -5,6 +5,8 @@ from __future__ import annotations
 
 from pathlib import Path
 
+from msw.qty import fmt_qty
+
 QUESTION = (
     "Do last year’s municipal solid waste county-to-facility shipments beat a "
     "mileage-plus-population assignment on held-out quarters?"
@@ -110,7 +112,10 @@ def three_sentences(
         gone_bit = f"{gone_pct:.0f}% of the parent’s cell win is gone"
     s3 = (
         f"MSW is {share_pct:.1f}% of 2024 Indiana-origin holdout tons, and "
-        f"{gone_bit}: last-year RMSE {ly:.1f} vs bar {bar:.1f} on {n} cells, "
-        f"against 6504.7 vs 16633.0 on 4370."
+        f"{gone_bit}: last-year RMSE {fmt_qty(ly, ndigits=1)} vs bar "
+        f"{fmt_qty(bar, ndigits=1)} on {fmt_qty(n)} cells, against "
+        f"{fmt_qty(PARENT_CITATION['intersection_last_year_rmse'], ndigits=1)} vs "
+        f"{fmt_qty(PARENT_CITATION['intersection_bar_rmse'], ndigits=1)} on "
+        f"{fmt_qty(PARENT_CITATION['n_intersection'])}."
     )
     return (s1, s2, s3)

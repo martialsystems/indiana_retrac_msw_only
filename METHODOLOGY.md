@@ -62,11 +62,11 @@ Three results. Do not average the first two. Do not bury the third.
 2. Origin-quarter totals. Last year can miss this year’s MSW volume. The bar cannot.
 3. What the tons are. MSW share of 2024 Indiana-origin holdout tons, plus how much of the parent’s cell win disappears.
 
-Parent citation, frozen, not recomputed: last year 6504.7 vs bar 16633.0 on 4370 intersection cells. Origin-total 23313.3 vs 0.0. Locked `5800fc3`.
+Parent citation, frozen, not recomputed: last year 6,504.7 vs bar 16,633.0 on 4,370 intersection cells. Origin-total 23,313.3 vs 0.0. Locked `5800fc3`.
 
 Cell-win disappearance:
 
-- Parent assignment ratio: 16633.0 / 6504.7 = 2.56.
+- Parent assignment ratio: 16,633.0 / 6,504.7 = 2.56.
 - MSW assignment ratio: bar RMSE / last-year RMSE on the MSW intersection.
 - Remaining: `(R_msw - 1) / (2.56 - 1)`. If last year no longer beats the bar, remaining is 0.
 - RMSE subtraction across objects is refused.
