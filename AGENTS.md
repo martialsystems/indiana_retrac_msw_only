@@ -6,7 +6,7 @@ Live lock `19ac5fa`. Parent science lock `5800fc3` is a statewide pooled citatio
 
 This tree is MSW-only. Same contest as the parent, new J, new n, new RMSE. Lead tons are the Municipal Solid Waste column. Do not clone Gibson onto Vermillion, Sullivan, Floyd, or any other origin. The diagnostic table is one table, not a model, and not a county repo. Vermillion is a Type I ADC pile at Cayuga RWS I, not a Gibson FGD clone and not a git.
 
-The public waste family is three repos: statewide parent `indiana_retrac_last_year` (`5800fc3`), Gibson child `indiana_retrac_gibson_origin` (`c89de5b`), and this MSW-only lock. Readable index is this README. Gist `66b896b0` stays the weather pointer.
+The public waste family is three repos: statewide parent `indiana_retrac_last_year` (`5800fc3`), Gibson child `indiana_retrac_gibson_origin` (`c89de5b`), and this MSW-only lock. Readable lock is this README. Index gist `66b896b0` lists Re-TRAC. Lane gist `1b6d686320adea674727af588e77bf80`. Stay off Site / `indiana_wx_pages`.
 
 Contestant is last year, same quarter. Bar is origin population over great-circle miles, J from train-era MSW receivers. Origin population cancels. Confirmation 2025 is out of train and out of J. The science lock is the public IDEM quarterly XLSX, not `app.re-trac.com`. Empty XLSX, unmatched origin county, missing facility coordinates, or wrong XLSX SHA stop (`run_live.py` exit 2). Stage 0 fixture before live. Two figures.
 
