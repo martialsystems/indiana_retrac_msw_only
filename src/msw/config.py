@@ -46,7 +46,7 @@ PARENT_REPO = "https://github.com/martialsystems/indiana_retrac_last_year"
 PARENT_LOCK = "5800fc3"
 GIBSON_REPO = "https://github.com/martialsystems/indiana_retrac_gibson_origin"
 GIBSON_LOCK = "c89de5b"
-SHEET_LOCK = ""
+SHEET_LOCK = "19ac5fa"
 
 PARENT_CITATION = {
     "sha": PARENT_LOCK,

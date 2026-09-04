@@ -2,7 +2,7 @@
 
 Public GitHub. MIT. Question: Do last year’s municipal solid waste county-to-facility shipments beat a mileage-plus-population assignment on held-out quarters?
 
-Parent science lock `5800fc3` is a statewide pooled citation only. Do not restamp it. Do not touch that git. Gibson science lock `c89de5b` stays pooled Gibson-origin. Do not start inbound-host there. Do not start inbound-host here. `indiana_research_console` stays empty. Winter Pages stay off.
+Live lock `19ac5fa`. Parent science lock `5800fc3` is a statewide pooled citation only. Do not restamp it. Do not touch that git. Gibson science lock `c89de5b` stays pooled Gibson-origin. Do not start inbound-host there. Do not start inbound-host here. `indiana_research_console` stays empty. Winter Pages stay off.
 
 This tree is MSW-only. Same contest as the parent, new J, new n, new RMSE. Lead tons are the Municipal Solid Waste column. Do not clone Gibson onto Vermillion, Sullivan, Floyd, or any other origin. The diagnostic table is one table, not a model, and not a county repo. Vermillion is a Type I ADC pile at Cayuga RWS I, not a Gibson FGD clone and not a git.
 
