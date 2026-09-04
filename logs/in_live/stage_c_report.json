@@ -1,0 +1,2291 @@
+{
+  "stage": "C",
+  "fixture": false,
+  "question": "Do last year\u2019s municipal solid waste county-to-facility shipments beat a mileage-plus-population assignment on held-out quarters?",
+  "contestant": "last_year",
+  "bar": "mileage_plus_population",
+  "lead_ton_col": "Municipal Solid Waste",
+  "ridge": false,
+  "hgb": false,
+  "sklearn_contestant": false,
+  "live_retrac_login": false,
+  "winter_page_hero": false,
+  "xlsx_ok": true,
+  "coords_ok": true,
+  "units": {
+    "skill": "rmse_tons"
+  },
+  "figures": [
+    "scatter.png",
+    "rmse_bars.png"
+  ],
+  "parent_lock": "5800fc3",
+  "parent_citation": {
+    "sha": "5800fc3",
+    "repo": "https://github.com/martialsystems/indiana_retrac_last_year",
+    "intersection_last_year_rmse": 6504.7,
+    "intersection_bar_rmse": 16633.0,
+    "n_intersection": 4370,
+    "origin_total_last_year_rmse": 23313.3,
+    "origin_total_bar_rmse": 0.0
+  },
+  "n_rows": 15924,
+  "n_train": 9177,
+  "n_holdout": 3318,
+  "n_confirm": 3429,
+  "n_facilities_j": 108,
+  "n_holdout_only_facilities": 5,
+  "n_gis": 79,
+  "n_centroid": 37,
+  "holdout": {
+    "n_cells": 3318,
+    "n_last_year": 2572,
+    "n_skip_last_year": 746,
+    "last_year": {
+      "rmse_tons": 3151.5467703163054,
+      "mae_tons": 853.9357853810263
+    },
+    "bar": {
+      "rmse_tons": 10144.277191771997,
+      "mae_tons": 3619.925533621808
+    },
+    "bar_all": {
+      "rmse_tons": 9069.13179640563,
+      "mae_tons": 2985.01805427491,
+      "n": 3318
+    },
+    "origin_total": {
+      "last_year_rmse": 6769.307703453975,
+      "bar_rmse": 0.0,
+      "n": 368
+    },
+    "last_year_beats_bar": true,
+    "by_county": [
+      {
+        "origin": "Marion",
+        "last_year_rmse": 7384.673078657861,
+        "bar_rmse": 31888.460765706997,
+        "bar_all_rmse": 29976.50382398761,
+        "n_ly": 96,
+        "n_bar": 96,
+        "n_bar_all": 113,
+        "holdout_tons": 2168254.42
+      },
+      {
+        "origin": "Lake",
+        "last_year_rmse": 3400.2971936034905,
+        "bar_rmse": 28591.26692057333,
+        "bar_all_rmse": 26489.601998313585,
+        "n_ly": 54,
+        "n_bar": 54,
+        "n_bar_all": 63,
+        "holdout_tons": 1144844.89
+      },
+      {
+        "origin": "Elkhart",
+        "last_year_rmse": 13982.455114448396,
+        "bar_rmse": 20097.12028790385,
+        "bar_all_rmse": 17592.77484612707,
+        "n_ly": 39,
+        "n_bar": 39,
+        "n_bar_all": 51,
+        "holdout_tons": 514021.5
+      },
+      {
+        "origin": "Allen",
+        "last_year_rmse": 2503.951674823634,
+        "bar_rmse": 21612.08094569141,
+        "bar_all_rmse": 18364.809796333273,
+        "n_ly": 48,
+        "n_bar": 48,
+        "n_bar_all": 67,
+        "holdout_tons": 471970.46
+      },
+      {
+        "origin": "Hamilton",
+        "last_year_rmse": 8099.759993629341,
+        "bar_rmse": 14218.330713611978,
+        "bar_all_rmse": 12531.97498813347,
+        "n_ly": 62,
+        "n_bar": 62,
+        "n_bar_all": 80,
+        "holdout_tons": 468739.38
+      },
+      {
+        "origin": "Porter",
+        "last_year_rmse": 2690.136441168294,
+        "bar_rmse": 9187.881599097998,
+        "bar_all_rmse": 8913.642637647847,
+        "n_ly": 62,
+        "n_bar": 62,
+        "n_bar_all": 66,
+        "holdout_tons": 403097.1
+      },
+      {
+        "origin": "Tippecanoe",
+        "last_year_rmse": 3067.436549090355,
+        "bar_rmse": 8484.115332106248,
+        "bar_all_rmse": 8566.178662760476,
+        "n_ly": 43,
+        "n_bar": 43,
+        "n_bar_all": 69,
+        "holdout_tons": 379552.78
+      },
+      {
+        "origin": "Madison",
+        "last_year_rmse": 804.399401528439,
+        "bar_rmse": 12162.004921342037,
+        "bar_all_rmse": 10845.58110747471,
+        "n_ly": 58,
+        "n_bar": 58,
+        "n_bar_all": 73,
+        "holdout_tons": 309326.62
+      },
+      {
+        "origin": "St. Joseph",
+        "last_year_rmse": 2404.2397070155716,
+        "bar_rmse": 12726.32447979723,
+        "bar_all_rmse": 10813.280061243822,
+        "n_ly": 31,
+        "n_bar": 31,
+        "n_bar_all": 43,
+        "holdout_tons": 306133.21
+      },
+      {
+        "origin": "Monroe",
+        "last_year_rmse": 3894.833499918029,
+        "bar_rmse": 9663.578573384106,
+        "bar_all_rmse": 9098.73449120973,
+        "n_ly": 43,
+        "n_bar": 43,
+        "n_bar_all": 49,
+        "holdout_tons": 289695.31
+      },
+      {
+        "origin": "Clark",
+        "last_year_rmse": 4144.736746966205,
+        "bar_rmse": 13875.351831082864,
+        "bar_all_rmse": 12078.91610791562,
+        "n_ly": 25,
+        "n_bar": 25,
+        "n_bar_all": 33,
+        "holdout_tons": 257466.15
+      },
+      {
+        "origin": "Delaware",
+        "last_year_rmse": 1167.7905800327208,
+        "bar_rmse": 12019.677459296161,
+        "bar_all_rmse": 10925.966026850332,
+        "n_ly": 38,
+        "n_bar": 38,
+        "n_bar_all": 46,
+        "holdout_tons": 248424.63999999998
+      },
+      {
+        "origin": "Vanderburgh",
+        "last_year_rmse": 7500.9788053493385,
+        "bar_rmse": 12468.87403572911,
+        "bar_all_rmse": 11208.639031826526,
+        "n_ly": 21,
+        "n_bar": 21,
+        "n_bar_all": 26,
+        "holdout_tons": 238257.65
+      },
+      {
+        "origin": "Boone",
+        "last_year_rmse": 7234.462142781131,
+        "bar_rmse": 9892.648921081576,
+        "bar_all_rmse": 9198.971595266836,
+        "n_ly": 51,
+        "n_bar": 51,
+        "n_bar_all": 59,
+        "holdout_tons": 210209.46
+      },
+      {
+        "origin": "Johnson",
+        "last_year_rmse": 1432.241422803289,
+        "bar_rmse": 6230.780078791915,
+        "bar_all_rmse": 5970.208200351386,
+        "n_ly": 78,
+        "n_bar": 78,
+        "n_bar_all": 85,
+        "holdout_tons": 193973.63
+      },
+      {
+        "origin": "Hendricks",
+        "last_year_rmse": 1433.8876581675067,
+        "bar_rmse": 8821.66820384423,
+        "bar_all_rmse": 7974.862509546381,
+        "n_ly": 51,
+        "n_bar": 51,
+        "n_bar_all": 67,
+        "holdout_tons": 190145.19
+      },
+      {
+        "origin": "Noble",
+        "last_year_rmse": 884.1671094747436,
+        "bar_rmse": 7434.817917711696,
+        "bar_all_rmse": 6765.541711340166,
+        "n_ly": 39,
+        "n_bar": 39,
+        "n_bar_all": 53,
+        "holdout_tons": 159492.2
+      },
+      {
+        "origin": "Hancock",
+        "last_year_rmse": 745.7758880557598,
+        "bar_rmse": 5488.898037847907,
+        "bar_all_rmse": 4983.824364433573,
+        "n_ly": 56,
+        "n_bar": 56,
+        "n_bar_all": 68,
+        "holdout_tons": 149528.6
+      },
+      {
+        "origin": "Howard",
+        "last_year_rmse": 3805.5221911555413,
+        "bar_rmse": 3441.969833962707,
+        "bar_all_rmse": 5696.974328654932,
+        "n_ly": 22,
+        "n_bar": 22,
+        "n_bar_all": 45,
+        "holdout_tons": 142964.37
+      },
+      {
+        "origin": "LaPorte",
+        "last_year_rmse": 262.32864836171063,
+        "bar_rmse": 6776.127155554843,
+        "bar_all_rmse": 6108.9430364865775,
+        "n_ly": 39,
+        "n_bar": 39,
+        "n_bar_all": 48,
+        "holdout_tons": 141320.59
+      },
+      {
+        "origin": "Kosciusko",
+        "last_year_rmse": 1858.6038973480092,
+        "bar_rmse": 4653.157348810277,
+        "bar_all_rmse": 3949.295297684871,
+        "n_ly": 43,
+        "n_bar": 43,
+        "n_bar_all": 60,
+        "holdout_tons": 126728.18
+      },
+      {
+        "origin": "Vigo",
+        "last_year_rmse": 2500.034394681662,
+        "bar_rmse": 9667.4303157698,
+        "bar_all_rmse": 7955.27006110921,
+        "n_ly": 23,
+        "n_bar": 23,
+        "n_bar_all": 34,
+        "holdout_tons": 114452.07
+      },
+      {
+        "origin": "Wayne",
+        "last_year_rmse": 1577.3958688293817,
+        "bar_rmse": 5882.850498063655,
+        "bar_all_rmse": 5370.816370436773,
+        "n_ly": 24,
+        "n_bar": 24,
+        "n_bar_all": 29,
+        "holdout_tons": 105685.64
+      },
+      {
+        "origin": "Bartholomew",
+        "last_year_rmse": 1293.1098172168547,
+        "bar_rmse": 6216.809507786054,
+        "bar_all_rmse": 5635.485386587791,
+        "n_ly": 46,
+        "n_bar": 46,
+        "n_bar_all": 56,
+        "holdout_tons": 103023.39
+      },
+      {
+        "origin": "Shelby",
+        "last_year_rmse": 1242.6359120690324,
+        "bar_rmse": 5391.060721033232,
+        "bar_all_rmse": 4961.33998438486,
+        "n_ly": 55,
+        "n_bar": 55,
+        "n_bar_all": 65,
+        "holdout_tons": 101990.72
+      },
+      {
+        "origin": "Jackson",
+        "last_year_rmse": 391.6462718199099,
+        "bar_rmse": 4941.52616566673,
+        "bar_all_rmse": 4190.1436621982275,
+        "n_ly": 23,
+        "n_bar": 23,
+        "n_bar_all": 32,
+        "holdout_tons": 94498.06
+      },
+      {
+        "origin": "Clay",
+        "last_year_rmse": 3213.2323416693666,
+        "bar_rmse": 8004.627404147951,
+        "bar_all_rmse": 6116.373400531729,
+        "n_ly": 14,
+        "n_bar": 14,
+        "n_bar_all": 24,
+        "holdout_tons": 84186.32
+      },
+      {
+        "origin": "Knox",
+        "last_year_rmse": 650.242983575735,
+        "bar_rmse": 4332.845729072121,
+        "bar_all_rmse": 3705.26028414487,
+        "n_ly": 19,
+        "n_bar": 19,
+        "n_bar_all": 26,
+        "holdout_tons": 71799.0
+      },
+      {
+        "origin": "Floyd",
+        "last_year_rmse": 616.9281035906859,
+        "bar_rmse": 6239.039789584799,
+        "bar_all_rmse": 6239.039789584799,
+        "n_ly": 19,
+        "n_bar": 19,
+        "n_bar_all": 19,
+        "holdout_tons": 70316.46
+      },
+      {
+        "origin": "Montgomery",
+        "last_year_rmse": 882.6775660529487,
+        "bar_rmse": 3420.5184681298197,
+        "bar_all_rmse": 3111.977021161357,
+        "n_ly": 38,
+        "n_bar": 38,
+        "n_bar_all": 50,
+        "holdout_tons": 68898.99
+      },
+      {
+        "origin": "DeKalb",
+        "last_year_rmse": 509.17123295428024,
+        "bar_rmse": 4236.441619201913,
+        "bar_all_rmse": 3460.5317673238524,
+        "n_ly": 22,
+        "n_bar": 22,
+        "n_bar_all": 33,
+        "holdout_tons": 68831.76
+      },
+      {
+        "origin": "Posey",
+        "last_year_rmse": 1016.0558015433994,
+        "bar_rmse": 7792.055791538032,
+        "bar_all_rmse": 7214.048536944172,
+        "n_ly": 12,
+        "n_bar": 12,
+        "n_bar_all": 14,
+        "holdout_tons": 64107.93
+      },
+      {
+        "origin": "Lawrence",
+        "last_year_rmse": 311.1111955796512,
+        "bar_rmse": 3847.219320940549,
+        "bar_all_rmse": 3588.411869305442,
+        "n_ly": 20,
+        "n_bar": 20,
+        "n_bar_all": 23,
+        "holdout_tons": 60712.95
+      },
+      {
+        "origin": "Morgan",
+        "last_year_rmse": 596.6023085842025,
+        "bar_rmse": 1356.2447507325537,
+        "bar_all_rmse": 1252.5884485378137,
+        "n_ly": 50,
+        "n_bar": 50,
+        "n_bar_all": 66,
+        "holdout_tons": 50543.25
+      },
+      {
+        "origin": "Grant",
+        "last_year_rmse": 174.32186016592217,
+        "bar_rmse": 1734.4304692310227,
+        "bar_all_rmse": 1404.8081851296608,
+        "n_ly": 41,
+        "n_bar": 41,
+        "n_bar_all": 64,
+        "holdout_tons": 48532.27
+      },
+      {
+        "origin": "Henry",
+        "last_year_rmse": 153.2879670331069,
+        "bar_rmse": 1496.544960384883,
+        "bar_all_rmse": 1337.0886374601926,
+        "n_ly": 35,
+        "n_bar": 35,
+        "n_bar_all": 44,
+        "holdout_tons": 47225.95
+      },
+      {
+        "origin": "Whitley",
+        "last_year_rmse": 221.6599758936148,
+        "bar_rmse": 1686.6698500374007,
+        "bar_all_rmse": 1529.1570492504352,
+        "n_ly": 38,
+        "n_bar": 38,
+        "n_bar_all": 49,
+        "holdout_tons": 46382.14
+      },
+      {
+        "origin": "Marshall",
+        "last_year_rmse": 282.69092676687706,
+        "bar_rmse": 2625.7808631302664,
+        "bar_all_rmse": 2440.596479076141,
+        "n_ly": 38,
+        "n_bar": 38,
+        "n_bar_all": 44,
+        "holdout_tons": 45599.369999999995
+      },
+      {
+        "origin": "Orange",
+        "last_year_rmse": 542.4305687527126,
+        "bar_rmse": 2814.8756031296816,
+        "bar_all_rmse": 2598.351644860754,
+        "n_ly": 23,
+        "n_bar": 23,
+        "n_bar_all": 27,
+        "holdout_tons": 44812.8
+      },
+      {
+        "origin": "Greene",
+        "last_year_rmse": 568.9502419807903,
+        "bar_rmse": 1504.8355456554127,
+        "bar_all_rmse": 1440.2533144887177,
+        "n_ly": 32,
+        "n_bar": 32,
+        "n_bar_all": 35,
+        "holdout_tons": 41392.41
+      },
+      {
+        "origin": "Clinton",
+        "last_year_rmse": 566.5845321564536,
+        "bar_rmse": 2487.731044931987,
+        "bar_all_rmse": 2128.103778209752,
+        "n_ly": 19,
+        "n_bar": 19,
+        "n_bar_all": 26,
+        "holdout_tons": 39551.76
+      },
+      {
+        "origin": "Warrick",
+        "last_year_rmse": 283.95661206863986,
+        "bar_rmse": 1880.5608808841375,
+        "bar_all_rmse": 1880.5608808841375,
+        "n_ly": 24,
+        "n_bar": 24,
+        "n_bar_all": 24,
+        "holdout_tons": 38947.83
+      },
+      {
+        "origin": "Putnam",
+        "last_year_rmse": 1091.9140139371132,
+        "bar_rmse": 1573.8455216757247,
+        "bar_all_rmse": 1353.4445152242195,
+        "n_ly": 31,
+        "n_bar": 31,
+        "n_bar_all": 42,
+        "holdout_tons": 37835.97
+      },
+      {
+        "origin": "Dubois",
+        "last_year_rmse": 318.5692027174001,
+        "bar_rmse": 4336.477445093924,
+        "bar_all_rmse": 3429.363781956376,
+        "n_ly": 15,
+        "n_bar": 15,
+        "n_bar_all": 24,
+        "holdout_tons": 35364.4
+      },
+      {
+        "origin": "Adams",
+        "last_year_rmse": 218.81175719139318,
+        "bar_rmse": 1497.8764560053298,
+        "bar_all_rmse": 1316.0013772003429,
+        "n_ly": 27,
+        "n_bar": 27,
+        "n_bar_all": 35,
+        "holdout_tons": 33970.78
+      },
+      {
+        "origin": "Scott",
+        "last_year_rmse": 395.4902259503035,
+        "bar_rmse": 1562.7983250168481,
+        "bar_all_rmse": 1521.463097513268,
+        "n_ly": 36,
+        "n_bar": 36,
+        "n_bar_all": 38,
+        "holdout_tons": 32687.69
+      },
+      {
+        "origin": "Cass",
+        "last_year_rmse": 136.80453992049073,
+        "bar_rmse": 897.7106367885809,
+        "bar_all_rmse": 1646.2345668337532,
+        "n_ly": 21,
+        "n_bar": 21,
+        "n_bar_all": 35,
+        "holdout_tons": 32458.96
+      },
+      {
+        "origin": "Huntington",
+        "last_year_rmse": 299.45789305426564,
+        "bar_rmse": 1274.0025653977436,
+        "bar_all_rmse": 1113.2777754373064,
+        "n_ly": 24,
+        "n_bar": 24,
+        "n_bar_all": 36,
+        "holdout_tons": 30497.329999999998
+      },
+      {
+        "origin": "Dearborn",
+        "last_year_rmse": 670.2630305584019,
+        "bar_rmse": 3069.855982033251,
+        "bar_all_rmse": 2659.0796478081697,
+        "n_ly": 12,
+        "n_bar": 12,
+        "n_bar_all": 16,
+        "holdout_tons": 30013.66
+      },
+      {
+        "origin": "Randolph",
+        "last_year_rmse": 774.9789070301636,
+        "bar_rmse": 2757.9733854805954,
+        "bar_all_rmse": 2600.558323268895,
+        "n_ly": 24,
+        "n_bar": 24,
+        "n_bar_all": 27,
+        "holdout_tons": 29282.170000000002
+      },
+      {
+        "origin": "Jasper",
+        "last_year_rmse": 257.4812585109351,
+        "bar_rmse": 1127.9752088457592,
+        "bar_all_rmse": 1022.0115628007433,
+        "n_ly": 32,
+        "n_bar": 32,
+        "n_bar_all": 39,
+        "holdout_tons": 28163.6
+      },
+      {
+        "origin": "Jefferson",
+        "last_year_rmse": 286.09423421985656,
+        "bar_rmse": 1363.1682919006607,
+        "bar_all_rmse": 1337.6957541595007,
+        "n_ly": 26,
+        "n_bar": 26,
+        "n_bar_all": 27,
+        "holdout_tons": 28133.06
+      },
+      {
+        "origin": "Daviess",
+        "last_year_rmse": 348.3989784413085,
+        "bar_rmse": 2054.838362636631,
+        "bar_all_rmse": 1954.6264421870803,
+        "n_ly": 19,
+        "n_bar": 19,
+        "n_bar_all": 21,
+        "holdout_tons": 27032.89
+      },
+      {
+        "origin": "Decatur",
+        "last_year_rmse": 298.11379864986895,
+        "bar_rmse": 3622.9636154250275,
+        "bar_all_rmse": 2687.0405422463596,
+        "n_ly": 11,
+        "n_bar": 11,
+        "n_bar_all": 20,
+        "holdout_tons": 26069.55
+      },
+      {
+        "origin": "Wabash",
+        "last_year_rmse": 220.74257484085038,
+        "bar_rmse": 1745.4078119095907,
+        "bar_all_rmse": 1315.5767579775502,
+        "n_ly": 19,
+        "n_bar": 19,
+        "n_bar_all": 34,
+        "holdout_tons": 25058.06
+      },
+      {
+        "origin": "Fayette",
+        "last_year_rmse": 1189.489574804252,
+        "bar_rmse": 1280.6350115293114,
+        "bar_all_rmse": 1210.3168815486986,
+        "n_ly": 25,
+        "n_bar": 25,
+        "n_bar_all": 28,
+        "holdout_tons": 23980.82
+      },
+      {
+        "origin": "Pulaski",
+        "last_year_rmse": 922.9142413727136,
+        "bar_rmse": 1743.6776840444468,
+        "bar_all_rmse": 1544.137710406916,
+        "n_ly": 28,
+        "n_bar": 28,
+        "n_bar_all": 36,
+        "holdout_tons": 23609.47
+      },
+      {
+        "origin": "Steuben",
+        "last_year_rmse": 222.45862394023888,
+        "bar_rmse": 1358.7961935893745,
+        "bar_all_rmse": 1189.404175348594,
+        "n_ly": 26,
+        "n_bar": 26,
+        "n_bar_all": 34,
+        "holdout_tons": 21998.26
+      },
+      {
+        "origin": "Wells",
+        "last_year_rmse": 824.2450774351036,
+        "bar_rmse": 1501.3850410505634,
+        "bar_all_rmse": 1419.178183419848,
+        "n_ly": 25,
+        "n_bar": 25,
+        "n_bar_all": 28,
+        "holdout_tons": 21588.53
+      },
+      {
+        "origin": "White",
+        "last_year_rmse": 551.7962079427513,
+        "bar_rmse": 1501.946961659037,
+        "bar_all_rmse": 1250.0878070576841,
+        "n_ly": 16,
+        "n_bar": 16,
+        "n_bar_all": 31,
+        "holdout_tons": 21259.31
+      },
+      {
+        "origin": "Harrison",
+        "last_year_rmse": 373.572680891812,
+        "bar_rmse": 1573.1422364306095,
+        "bar_all_rmse": 1540.1268200399393,
+        "n_ly": 23,
+        "n_bar": 23,
+        "n_bar_all": 24,
+        "holdout_tons": 20700.3
+      },
+      {
+        "origin": "Jennings",
+        "last_year_rmse": 258.8909848007673,
+        "bar_rmse": 1361.0561648856433,
+        "bar_all_rmse": 1260.2450838080058,
+        "n_ly": 18,
+        "n_bar": 18,
+        "n_bar_all": 21,
+        "holdout_tons": 20653.02
+      },
+      {
+        "origin": "Jay",
+        "last_year_rmse": 352.14532173187683,
+        "bar_rmse": 1330.3304176977304,
+        "bar_all_rmse": 1197.413945828062,
+        "n_ly": 17,
+        "n_bar": 17,
+        "n_bar_all": 21,
+        "holdout_tons": 20537.649999999998
+      },
+      {
+        "origin": "Gibson",
+        "last_year_rmse": 210.08339829101197,
+        "bar_rmse": 1610.441000194418,
+        "bar_all_rmse": 1413.505447132116,
+        "n_ly": 16,
+        "n_bar": 16,
+        "n_bar_all": 21,
+        "holdout_tons": 18916.86
+      },
+      {
+        "origin": "LaGrange",
+        "last_year_rmse": 351.68035393281167,
+        "bar_rmse": 944.0445843016465,
+        "bar_all_rmse": 820.3002807637032,
+        "n_ly": 26,
+        "n_bar": 26,
+        "n_bar_all": 37,
+        "holdout_tons": 18888.29
+      },
+      {
+        "origin": "Miami",
+        "last_year_rmse": 95.63144369823932,
+        "bar_rmse": 1230.0333002353395,
+        "bar_all_rmse": 1089.7814364862868,
+        "n_ly": 21,
+        "n_bar": 21,
+        "n_bar_all": 30,
+        "holdout_tons": 18623.05
+      },
+      {
+        "origin": "Newton",
+        "last_year_rmse": 116.01188864570244,
+        "bar_rmse": 978.3416116511723,
+        "bar_all_rmse": 930.1110824967589,
+        "n_ly": 28,
+        "n_bar": 28,
+        "n_bar_all": 31,
+        "holdout_tons": 17720.37
+      },
+      {
+        "origin": "Blackford",
+        "last_year_rmse": 310.96893413973044,
+        "bar_rmse": 861.464905174089,
+        "bar_all_rmse": 681.3613592396032,
+        "n_ly": 20,
+        "n_bar": 20,
+        "n_bar_all": 32,
+        "holdout_tons": 17027.75
+      },
+      {
+        "origin": "Washington",
+        "last_year_rmse": 171.01567474942172,
+        "bar_rmse": 1013.6366641254473,
+        "bar_all_rmse": 945.6768542650233,
+        "n_ly": 20,
+        "n_bar": 20,
+        "n_bar_all": 23,
+        "holdout_tons": 14571.36
+      },
+      {
+        "origin": "Fulton",
+        "last_year_rmse": 535.1335133743388,
+        "bar_rmse": 1038.3329027565173,
+        "bar_all_rmse": 855.0143943642989,
+        "n_ly": 22,
+        "n_bar": 22,
+        "n_bar_all": 33,
+        "holdout_tons": 13416.960000000001
+      },
+      {
+        "origin": "Ripley",
+        "last_year_rmse": 169.05274563480677,
+        "bar_rmse": 1515.7823751514495,
+        "bar_all_rmse": 1467.6920108312218,
+        "n_ly": 15,
+        "n_bar": 15,
+        "n_bar_all": 16,
+        "holdout_tons": 12244.27
+      },
+      {
+        "origin": "Sullivan",
+        "last_year_rmse": 256.81813712344297,
+        "bar_rmse": 1740.4511787791541,
+        "bar_all_rmse": 1305.6810139350016,
+        "n_ly": 9,
+        "n_bar": 9,
+        "n_bar_all": 16,
+        "holdout_tons": 11925.02
+      },
+      {
+        "origin": "Rush",
+        "last_year_rmse": 247.37406439102165,
+        "bar_rmse": 1169.6759513310305,
+        "bar_all_rmse": 1138.5928804476573,
+        "n_ly": 18,
+        "n_bar": 18,
+        "n_bar_all": 19,
+        "holdout_tons": 11814.86
+      },
+      {
+        "origin": "Starke",
+        "last_year_rmse": 340.6916746399382,
+        "bar_rmse": 730.885921249304,
+        "bar_all_rmse": 665.5227527891469,
+        "n_ly": 29,
+        "n_bar": 29,
+        "n_bar_all": 35,
+        "holdout_tons": 10092.93
+      },
+      {
+        "origin": "Carroll",
+        "last_year_rmse": 193.03100373631247,
+        "bar_rmse": 178.5825283051157,
+        "bar_all_rmse": 451.3006177289139,
+        "n_ly": 29,
+        "n_bar": 29,
+        "n_bar_all": 39,
+        "holdout_tons": 9483.86
+      },
+      {
+        "origin": "Parke",
+        "last_year_rmse": 166.81653490811394,
+        "bar_rmse": 729.4108685296845,
+        "bar_all_rmse": 583.7222177423071,
+        "n_ly": 16,
+        "n_bar": 16,
+        "n_bar_all": 25,
+        "holdout_tons": 9257.76
+      },
+      {
+        "origin": "Owen",
+        "last_year_rmse": 228.59422738501075,
+        "bar_rmse": 535.4092420891112,
+        "bar_all_rmse": 441.81234714343697,
+        "n_ly": 16,
+        "n_bar": 16,
+        "n_bar_all": 31,
+        "holdout_tons": 9064.38
+      },
+      {
+        "origin": "Vermillion",
+        "last_year_rmse": 280.15640265751557,
+        "bar_rmse": 809.3263809248183,
+        "bar_all_rmse": 798.5544754268977,
+        "n_ly": 12,
+        "n_bar": 12,
+        "n_bar_all": 18,
+        "holdout_tons": 9003.01
+      },
+      {
+        "origin": "Tipton",
+        "last_year_rmse": 197.34885797744053,
+        "bar_rmse": 443.0458599367501,
+        "bar_all_rmse": 395.0561868414154,
+        "n_ly": 20,
+        "n_bar": 20,
+        "n_bar_all": 34,
+        "holdout_tons": 8732.08
+      },
+      {
+        "origin": "Franklin",
+        "last_year_rmse": 1263.389310368679,
+        "bar_rmse": 1092.6688625269544,
+        "bar_all_rmse": 928.6362761329568,
+        "n_ly": 13,
+        "n_bar": 13,
+        "n_bar_all": 18,
+        "holdout_tons": 7913.09
+      },
+      {
+        "origin": "Pike",
+        "last_year_rmse": 73.43564524335368,
+        "bar_rmse": 831.7978373467598,
+        "bar_all_rmse": 774.3705559771179,
+        "n_ly": 13,
+        "n_bar": 13,
+        "n_bar_all": 15,
+        "holdout_tons": 7378.83
+      },
+      {
+        "origin": "Brown",
+        "last_year_rmse": 308.4974311706483,
+        "bar_rmse": 619.2440856243092,
+        "bar_all_rmse": 536.4614885521352,
+        "n_ly": 18,
+        "n_bar": 18,
+        "n_bar_all": 24,
+        "holdout_tons": 7355.42
+      },
+      {
+        "origin": "Crawford",
+        "last_year_rmse": 191.41380089071055,
+        "bar_rmse": 420.3806657827399,
+        "bar_all_rmse": 401.71581494385475,
+        "n_ly": 21,
+        "n_bar": 21,
+        "n_bar_all": 23,
+        "holdout_tons": 5935.33
+      },
+      {
+        "origin": "Spencer",
+        "last_year_rmse": 134.83540262112177,
+        "bar_rmse": 845.7869952991445,
+        "bar_all_rmse": 756.5009357726354,
+        "n_ly": 8,
+        "n_bar": 8,
+        "n_bar_all": 10,
+        "holdout_tons": 5357.74
+      },
+      {
+        "origin": "Fountain",
+        "last_year_rmse": 150.416583194806,
+        "bar_rmse": 668.6042769087805,
+        "bar_all_rmse": 592.735928351754,
+        "n_ly": 11,
+        "n_bar": 11,
+        "n_bar_all": 14,
+        "holdout_tons": 5084.17
+      },
+      {
+        "origin": "Switzerland",
+        "last_year_rmse": 348.70109252051395,
+        "bar_rmse": 793.9225355763336,
+        "bar_all_rmse": 710.1205385587139,
+        "n_ly": 8,
+        "n_bar": 8,
+        "n_bar_all": 10,
+        "holdout_tons": 4702.67
+      },
+      {
+        "origin": "Martin",
+        "last_year_rmse": 167.06831496213073,
+        "bar_rmse": 216.88174011540087,
+        "bar_all_rmse": 213.1224895358225,
+        "n_ly": 28,
+        "n_bar": 28,
+        "n_bar_all": 29,
+        "holdout_tons": 4286.57
+      },
+      {
+        "origin": "Perry",
+        "last_year_rmse": 120.14131346044122,
+        "bar_rmse": 585.7434699389896,
+        "bar_all_rmse": 415.09004741627916,
+        "n_ly": 7,
+        "n_bar": 7,
+        "n_bar_all": 14,
+        "holdout_tons": 3328.92
+      },
+      {
+        "origin": "Benton",
+        "last_year_rmse": 93.07704437722548,
+        "bar_rmse": 400.67917432894745,
+        "bar_all_rmse": 327.2125823806136,
+        "n_ly": 10,
+        "n_bar": 10,
+        "n_bar_all": 15,
+        "holdout_tons": 2791.72
+      },
+      {
+        "origin": "Warren",
+        "last_year_rmse": 165.38220252225182,
+        "bar_rmse": 260.94613401762865,
+        "bar_all_rmse": 195.80184795360313,
+        "n_ly": 9,
+        "n_bar": 9,
+        "n_bar_all": 16,
+        "holdout_tons": 1723.3700000000001
+      },
+      {
+        "origin": "Union",
+        "last_year_rmse": 48.554065226302114,
+        "bar_rmse": 81.14426893168512,
+        "bar_all_rmse": 75.15481749072299,
+        "n_ly": 12,
+        "n_bar": 12,
+        "n_bar_all": 14,
+        "holdout_tons": 952.88
+      },
+      {
+        "origin": "Ohio",
+        "last_year_rmse": 14.41767621706078,
+        "bar_rmse": 111.0330691030447,
+        "bar_all_rmse": 94.72178930033758,
+        "n_ly": 8,
+        "n_bar": 8,
+        "n_bar_all": 11,
+        "holdout_tons": 668.16
+      }
+    ]
+  },
+  "confirm": {
+    "n_cells": 3429,
+    "n_last_year": 2716,
+    "n_skip_last_year": 713,
+    "last_year": {
+      "rmse_tons": 2145.3516339329412,
+      "mae_tons": 635.9745544918999
+    },
+    "bar": {
+      "rmse_tons": 9959.839750234309,
+      "mae_tons": 3556.0374000414326
+    },
+    "bar_all": {
+      "rmse_tons": 9040.698185599991,
+      "mae_tons": 2922.574854088243,
+      "n": 3429
+    },
+    "origin_total": {
+      "last_year_rmse": 6814.713931776397,
+      "bar_rmse": 0.0,
+      "n": 368
+    },
+    "last_year_beats_bar": true,
+    "by_county": [
+      {
+        "origin": "Marion",
+        "last_year_rmse": 6771.320185574181,
+        "bar_rmse": 30844.825863059774,
+        "bar_all_rmse": 28307.94726782487,
+        "n_ly": 101,
+        "n_bar": 101,
+        "n_bar_all": 123,
+        "holdout_tons": 2020427.47
+      },
+      {
+        "origin": "Lake",
+        "last_year_rmse": 3824.3995717659564,
+        "bar_rmse": 28386.679115968505,
+        "bar_all_rmse": 28573.273394805346,
+        "n_ly": 55,
+        "n_bar": 55,
+        "n_bar_all": 64,
+        "holdout_tons": 1138768.36
+      },
+      {
+        "origin": "Elkhart",
+        "last_year_rmse": 5343.045581671432,
+        "bar_rmse": 19570.46867522764,
+        "bar_all_rmse": 17476.213843393358,
+        "n_ly": 43,
+        "n_bar": 43,
+        "n_bar_all": 54,
+        "holdout_tons": 509223.49
+      },
+      {
+        "origin": "Allen",
+        "last_year_rmse": 2279.731634881768,
+        "bar_rmse": 18588.895358542875,
+        "bar_all_rmse": 16899.159274815658,
+        "n_ly": 57,
+        "n_bar": 57,
+        "n_bar_all": 69,
+        "holdout_tons": 480418.62
+      },
+      {
+        "origin": "Hamilton",
+        "last_year_rmse": 2062.7051467568876,
+        "bar_rmse": 12369.114566247139,
+        "bar_all_rmse": 11011.012063581313,
+        "n_ly": 68,
+        "n_bar": 68,
+        "n_bar_all": 86,
+        "holdout_tons": 428349.29
+      },
+      {
+        "origin": "Porter",
+        "last_year_rmse": 1809.6414369578854,
+        "bar_rmse": 10133.517580057154,
+        "bar_all_rmse": 9820.263674382808,
+        "n_ly": 60,
+        "n_bar": 60,
+        "n_bar_all": 64,
+        "holdout_tons": 413403.46
+      },
+      {
+        "origin": "Tippecanoe",
+        "last_year_rmse": 2190.635922995592,
+        "bar_rmse": 10759.763078637274,
+        "bar_all_rmse": 9789.028067675095,
+        "n_ly": 48,
+        "n_bar": 48,
+        "n_bar_all": 58,
+        "holdout_tons": 366634.97000000003
+      },
+      {
+        "origin": "Madison",
+        "last_year_rmse": 523.3818207386086,
+        "bar_rmse": 12185.319654690886,
+        "bar_all_rmse": 11438.672315399788,
+        "n_ly": 59,
+        "n_bar": 59,
+        "n_bar_all": 67,
+        "holdout_tons": 312647.3
+      },
+      {
+        "origin": "Monroe",
+        "last_year_rmse": 2615.097747817175,
+        "bar_rmse": 11173.338034020875,
+        "bar_all_rmse": 9877.147728441487,
+        "n_ly": 39,
+        "n_bar": 39,
+        "n_bar_all": 50,
+        "holdout_tons": 296559.3
+      },
+      {
+        "origin": "St. Joseph",
+        "last_year_rmse": 3752.9723109349925,
+        "bar_rmse": 10688.22356506551,
+        "bar_all_rmse": 9516.567913139594,
+        "n_ly": 38,
+        "n_bar": 38,
+        "n_bar_all": 48,
+        "holdout_tons": 291599.52
+      },
+      {
+        "origin": "Vanderburgh",
+        "last_year_rmse": 6823.364761372361,
+        "bar_rmse": 13904.466967390494,
+        "bar_all_rmse": 12498.307409706666,
+        "n_ly": 21,
+        "n_bar": 21,
+        "n_bar_all": 26,
+        "holdout_tons": 265760.85
+      },
+      {
+        "origin": "Boone",
+        "last_year_rmse": 5144.889435032216,
+        "bar_rmse": 12511.017063623705,
+        "bar_all_rmse": 10866.583118624492,
+        "n_ly": 49,
+        "n_bar": 49,
+        "n_bar_all": 65,
+        "holdout_tons": 250074.01
+      },
+      {
+        "origin": "Delaware",
+        "last_year_rmse": 759.5723765243104,
+        "bar_rmse": 12821.226969784646,
+        "bar_all_rmse": 10864.40734195246,
+        "n_ly": 33,
+        "n_bar": 33,
+        "n_bar_all": 46,
+        "holdout_tons": 247592.31
+      },
+      {
+        "origin": "Clark",
+        "last_year_rmse": 3549.1230309834496,
+        "bar_rmse": 11837.224457977092,
+        "bar_all_rmse": 11074.177597859052,
+        "n_ly": 28,
+        "n_bar": 28,
+        "n_bar_all": 32,
+        "holdout_tons": 223193.83
+      },
+      {
+        "origin": "Johnson",
+        "last_year_rmse": 2147.1388509442463,
+        "bar_rmse": 7306.657303779768,
+        "bar_all_rmse": 6819.153348606129,
+        "n_ly": 79,
+        "n_bar": 79,
+        "n_bar_all": 91,
+        "holdout_tons": 215246.15
+      },
+      {
+        "origin": "Hendricks",
+        "last_year_rmse": 703.5482580503341,
+        "bar_rmse": 8950.320315241785,
+        "bar_all_rmse": 8394.232248442746,
+        "n_ly": 53,
+        "n_bar": 53,
+        "n_bar_all": 64,
+        "holdout_tons": 196925.56
+      },
+      {
+        "origin": "Noble",
+        "last_year_rmse": 705.5623818387069,
+        "bar_rmse": 6624.128211476102,
+        "bar_all_rmse": 6214.128644705818,
+        "n_ly": 44,
+        "n_bar": 44,
+        "n_bar_all": 50,
+        "holdout_tons": 153507.31
+      },
+      {
+        "origin": "Hancock",
+        "last_year_rmse": 861.6975417519133,
+        "bar_rmse": 5333.544152863593,
+        "bar_all_rmse": 4819.174884451456,
+        "n_ly": 62,
+        "n_bar": 62,
+        "n_bar_all": 76,
+        "holdout_tons": 151257.31
+      },
+      {
+        "origin": "LaPorte",
+        "last_year_rmse": 544.8864455706957,
+        "bar_rmse": 6063.133044983602,
+        "bar_all_rmse": 5671.879806786922,
+        "n_ly": 42,
+        "n_bar": 42,
+        "n_bar_all": 48,
+        "holdout_tons": 131718.92
+      },
+      {
+        "origin": "Howard",
+        "last_year_rmse": 836.4082334292723,
+        "bar_rmse": 6511.600070820503,
+        "bar_all_rmse": 5117.317663512335,
+        "n_ly": 29,
+        "n_bar": 29,
+        "n_bar_all": 47,
+        "holdout_tons": 130658.59
+      },
+      {
+        "origin": "Kosciusko",
+        "last_year_rmse": 700.7588243368757,
+        "bar_rmse": 4129.797851384819,
+        "bar_all_rmse": 3868.235544751975,
+        "n_ly": 50,
+        "n_bar": 50,
+        "n_bar_all": 57,
+        "holdout_tons": 122541.68
+      },
+      {
+        "origin": "Shelby",
+        "last_year_rmse": 954.1900470927734,
+        "bar_rmse": 6154.198182655079,
+        "bar_all_rmse": 5751.739255503432,
+        "n_ly": 55,
+        "n_bar": 55,
+        "n_bar_all": 63,
+        "holdout_tons": 116559.26000000001
+      },
+      {
+        "origin": "Vigo",
+        "last_year_rmse": 928.8314672053447,
+        "bar_rmse": 9974.0175322333,
+        "bar_all_rmse": 8923.811017359858,
+        "n_ly": 24,
+        "n_bar": 24,
+        "n_bar_all": 30,
+        "holdout_tons": 114894.73
+      },
+      {
+        "origin": "Bartholomew",
+        "last_year_rmse": 876.9812587988665,
+        "bar_rmse": 6894.349981833133,
+        "bar_all_rmse": 6237.142595905292,
+        "n_ly": 45,
+        "n_bar": 45,
+        "n_bar_all": 55,
+        "holdout_tons": 112383.04000000001
+      },
+      {
+        "origin": "Montgomery",
+        "last_year_rmse": 2826.7052331999535,
+        "bar_rmse": 5684.267434002409,
+        "bar_all_rmse": 5231.524910897173,
+        "n_ly": 38,
+        "n_bar": 38,
+        "n_bar_all": 45,
+        "holdout_tons": 98784.67
+      },
+      {
+        "origin": "Wayne",
+        "last_year_rmse": 1636.2522301144609,
+        "bar_rmse": 5422.080946164099,
+        "bar_all_rmse": 4245.573749274714,
+        "n_ly": 22,
+        "n_bar": 22,
+        "n_bar_all": 36,
+        "holdout_tons": 97448.37
+      },
+      {
+        "origin": "Jackson",
+        "last_year_rmse": 551.6504113468332,
+        "bar_rmse": 4781.677967595803,
+        "bar_all_rmse": 3993.749720814838,
+        "n_ly": 23,
+        "n_bar": 23,
+        "n_bar_all": 33,
+        "holdout_tons": 91285.68
+      },
+      {
+        "origin": "Clay",
+        "last_year_rmse": 1064.5499435817937,
+        "bar_rmse": 8021.691130553149,
+        "bar_all_rmse": 6948.761262730578,
+        "n_ly": 15,
+        "n_bar": 15,
+        "n_bar_all": 20,
+        "holdout_tons": 87095.3
+      },
+      {
+        "origin": "DeKalb",
+        "last_year_rmse": 389.092373777928,
+        "bar_rmse": 3960.0832660607175,
+        "bar_all_rmse": 3284.486977887175,
+        "n_ly": 28,
+        "n_bar": 28,
+        "n_bar_all": 41,
+        "holdout_tons": 74179.53
+      },
+      {
+        "origin": "Knox",
+        "last_year_rmse": 367.7074131283801,
+        "bar_rmse": 3873.1522024533488,
+        "bar_all_rmse": 3450.095087496603,
+        "n_ly": 23,
+        "n_bar": 23,
+        "n_bar_all": 29,
+        "holdout_tons": 68538.79
+      },
+      {
+        "origin": "Floyd",
+        "last_year_rmse": 463.96241574189236,
+        "bar_rmse": 6122.797057871293,
+        "bar_all_rmse": 5448.062799695963,
+        "n_ly": 19,
+        "n_bar": 19,
+        "n_bar_all": 24,
+        "holdout_tons": 68436.48
+      },
+      {
+        "origin": "Posey",
+        "last_year_rmse": 382.68244100036776,
+        "bar_rmse": 6995.212526694542,
+        "bar_all_rmse": 6169.498223556599,
+        "n_ly": 14,
+        "n_bar": 14,
+        "n_bar_all": 18,
+        "holdout_tons": 63492.64
+      },
+      {
+        "origin": "Lawrence",
+        "last_year_rmse": 277.91283184617777,
+        "bar_rmse": 3835.8432307301255,
+        "bar_all_rmse": 2972.4442398574147,
+        "n_ly": 21,
+        "n_bar": 21,
+        "n_bar_all": 35,
+        "holdout_tons": 62029.51
+      },
+      {
+        "origin": "Morgan",
+        "last_year_rmse": 443.7113890209928,
+        "bar_rmse": 1476.6067985349164,
+        "bar_all_rmse": 1465.5973590775218,
+        "n_ly": 49,
+        "n_bar": 49,
+        "n_bar_all": 53,
+        "holdout_tons": 57692.9
+      },
+      {
+        "origin": "Grant",
+        "last_year_rmse": 230.9611189580843,
+        "bar_rmse": 1641.8393620683976,
+        "bar_all_rmse": 1520.283999289421,
+        "n_ly": 54,
+        "n_bar": 54,
+        "n_bar_all": 63,
+        "holdout_tons": 49388.82
+      },
+      {
+        "origin": "Greene",
+        "last_year_rmse": 464.2442933449299,
+        "bar_rmse": 1800.2049299759744,
+        "bar_all_rmse": 1647.19027932385,
+        "n_ly": 30,
+        "n_bar": 30,
+        "n_bar_all": 37,
+        "holdout_tons": 48885.75
+      },
+      {
+        "origin": "Whitley",
+        "last_year_rmse": 267.3049372553397,
+        "bar_rmse": 1870.3172201700543,
+        "bar_all_rmse": 1735.023728455588,
+        "n_ly": 37,
+        "n_bar": 37,
+        "n_bar_all": 43,
+        "holdout_tons": 46618.16
+      },
+      {
+        "origin": "Henry",
+        "last_year_rmse": 295.8885717579672,
+        "bar_rmse": 1447.7999511021,
+        "bar_all_rmse": 1315.8041725237488,
+        "n_ly": 33,
+        "n_bar": 33,
+        "n_bar_all": 40,
+        "holdout_tons": 46501.16
+      },
+      {
+        "origin": "Orange",
+        "last_year_rmse": 151.71155798450874,
+        "bar_rmse": 2802.856844443265,
+        "bar_all_rmse": 2415.1950264498114,
+        "n_ly": 23,
+        "n_bar": 23,
+        "n_bar_all": 31,
+        "holdout_tons": 43956.2
+      },
+      {
+        "origin": "Marshall",
+        "last_year_rmse": 594.5841505387398,
+        "bar_rmse": 2488.9373519497667,
+        "bar_all_rmse": 2076.4743042444707,
+        "n_ly": 32,
+        "n_bar": 32,
+        "n_bar_all": 46,
+        "holdout_tons": 41854.590000000004
+      },
+      {
+        "origin": "Warrick",
+        "last_year_rmse": 368.3609602459704,
+        "bar_rmse": 1846.9234326271423,
+        "bar_all_rmse": 1846.9234326271423,
+        "n_ly": 21,
+        "n_bar": 21,
+        "n_bar_all": 21,
+        "holdout_tons": 38104.92
+      },
+      {
+        "origin": "Scott",
+        "last_year_rmse": 602.4161974962843,
+        "bar_rmse": 1922.6671674406534,
+        "bar_all_rmse": 1843.094252555638,
+        "n_ly": 34,
+        "n_bar": 34,
+        "n_bar_all": 37,
+        "holdout_tons": 35786.07
+      },
+      {
+        "origin": "Clinton",
+        "last_year_rmse": 479.6798041496962,
+        "bar_rmse": 2041.4620160225948,
+        "bar_all_rmse": 1667.9223840882728,
+        "n_ly": 22,
+        "n_bar": 22,
+        "n_bar_all": 33,
+        "holdout_tons": 35701.69
+      },
+      {
+        "origin": "Adams",
+        "last_year_rmse": 195.02500483454497,
+        "bar_rmse": 1414.4003498272968,
+        "bar_all_rmse": 1184.4909209884343,
+        "n_ly": 28,
+        "n_bar": 28,
+        "n_bar_all": 40,
+        "holdout_tons": 34708.04
+      },
+      {
+        "origin": "Randolph",
+        "last_year_rmse": 752.7705148503096,
+        "bar_rmse": 3133.859146056683,
+        "bar_all_rmse": 2814.6003036888765,
+        "n_ly": 25,
+        "n_bar": 25,
+        "n_bar_all": 31,
+        "holdout_tons": 34234.07
+      },
+      {
+        "origin": "Dearborn",
+        "last_year_rmse": 1246.8735232940296,
+        "bar_rmse": 3471.437745433963,
+        "bar_all_rmse": 2916.9520777072453,
+        "n_ly": 12,
+        "n_bar": 12,
+        "n_bar_all": 17,
+        "holdout_tons": 33927.090000000004
+      },
+      {
+        "origin": "Dubois",
+        "last_year_rmse": 286.47504695483985,
+        "bar_rmse": 3737.8861428288924,
+        "bar_all_rmse": 3110.843243850633,
+        "n_ly": 18,
+        "n_bar": 18,
+        "n_bar_all": 26,
+        "holdout_tons": 33505.79
+      },
+      {
+        "origin": "Cass",
+        "last_year_rmse": 519.134189196115,
+        "bar_rmse": 2170.2273540239444,
+        "bar_all_rmse": 1772.2073743510286,
+        "n_ly": 26,
+        "n_bar": 26,
+        "n_bar_all": 39,
+        "holdout_tons": 32497.94
+      },
+      {
+        "origin": "Huntington",
+        "last_year_rmse": 203.47699749603146,
+        "bar_rmse": 1298.223188524826,
+        "bar_all_rmse": 1072.5398344212501,
+        "n_ly": 30,
+        "n_bar": 30,
+        "n_bar_all": 44,
+        "holdout_tons": 31659.56
+      },
+      {
+        "origin": "Daviess",
+        "last_year_rmse": 430.48411194472925,
+        "bar_rmse": 2355.0472730928454,
+        "bar_all_rmse": 1875.2940094845667,
+        "n_ly": 19,
+        "n_bar": 19,
+        "n_bar_all": 30,
+        "holdout_tons": 30067.07
+      },
+      {
+        "origin": "Jasper",
+        "last_year_rmse": 176.85685805664045,
+        "bar_rmse": 1052.6782630849364,
+        "bar_all_rmse": 1002.9354330148192,
+        "n_ly": 36,
+        "n_bar": 36,
+        "n_bar_all": 44,
+        "holdout_tons": 29430.63
+      },
+      {
+        "origin": "Decatur",
+        "last_year_rmse": 711.3171918162342,
+        "bar_rmse": 3544.8601323581847,
+        "bar_all_rmse": 2927.224146957105,
+        "n_ly": 15,
+        "n_bar": 15,
+        "n_bar_all": 22,
+        "holdout_tons": 28763.26
+      },
+      {
+        "origin": "Jefferson",
+        "last_year_rmse": 182.6295850053621,
+        "bar_rmse": 1381.4980512080801,
+        "bar_all_rmse": 1331.409961506179,
+        "n_ly": 26,
+        "n_bar": 26,
+        "n_bar_all": 28,
+        "holdout_tons": 28073.48
+      },
+      {
+        "origin": "Fayette",
+        "last_year_rmse": 849.3358201310554,
+        "bar_rmse": 1380.8467975548926,
+        "bar_all_rmse": 1285.8007158310204,
+        "n_ly": 26,
+        "n_bar": 26,
+        "n_bar_all": 30,
+        "holdout_tons": 27924.68
+      },
+      {
+        "origin": "Putnam",
+        "last_year_rmse": 1355.6231365546112,
+        "bar_rmse": 1528.4424166007711,
+        "bar_all_rmse": 1421.6697722981062,
+        "n_ly": 37,
+        "n_bar": 37,
+        "n_bar_all": 43,
+        "holdout_tons": 27563.24
+      },
+      {
+        "origin": "Jay",
+        "last_year_rmse": 1177.4574122423471,
+        "bar_rmse": 2061.402513510467,
+        "bar_all_rmse": 1715.599625154549,
+        "n_ly": 18,
+        "n_bar": 18,
+        "n_bar_all": 26,
+        "holdout_tons": 25730.88
+      },
+      {
+        "origin": "Wells",
+        "last_year_rmse": 471.094556219874,
+        "bar_rmse": 1597.2445643387,
+        "bar_all_rmse": 1305.7475302680825,
+        "n_ly": 26,
+        "n_bar": 26,
+        "n_bar_all": 39,
+        "holdout_tons": 25309.99
+      },
+      {
+        "origin": "Wabash",
+        "last_year_rmse": 83.62229391308111,
+        "bar_rmse": 1421.9152464779697,
+        "bar_all_rmse": 1290.742363650425,
+        "n_ly": 28,
+        "n_bar": 28,
+        "n_bar_all": 34,
+        "holdout_tons": 24906.8
+      },
+      {
+        "origin": "Steuben",
+        "last_year_rmse": 304.90472453004196,
+        "bar_rmse": 1394.407549096955,
+        "bar_all_rmse": 1180.6687729538603,
+        "n_ly": 27,
+        "n_bar": 27,
+        "n_bar_all": 38,
+        "holdout_tons": 23515.32
+      },
+      {
+        "origin": "Blackford",
+        "last_year_rmse": 697.4861565909391,
+        "bar_rmse": 1193.361401170993,
+        "bar_all_rmse": 1052.4207664117987,
+        "n_ly": 25,
+        "n_bar": 25,
+        "n_bar_all": 33,
+        "holdout_tons": 22990.68
+      },
+      {
+        "origin": "Jennings",
+        "last_year_rmse": 306.61224604299395,
+        "bar_rmse": 1422.3897088016438,
+        "bar_all_rmse": 1359.6856996936667,
+        "n_ly": 17,
+        "n_bar": 17,
+        "n_bar_all": 19,
+        "holdout_tons": 22048.28
+      },
+      {
+        "origin": "Gibson",
+        "last_year_rmse": 354.4741950234178,
+        "bar_rmse": 1826.302373742906,
+        "bar_all_rmse": 1683.3006357867298,
+        "n_ly": 16,
+        "n_bar": 16,
+        "n_bar_all": 19,
+        "holdout_tons": 21494.94
+      },
+      {
+        "origin": "White",
+        "last_year_rmse": 428.20036010221514,
+        "bar_rmse": 1332.839965097991,
+        "bar_all_rmse": 1032.9845890484876,
+        "n_ly": 24,
+        "n_bar": 24,
+        "n_bar_all": 40,
+        "holdout_tons": 20837.88
+      },
+      {
+        "origin": "Harrison",
+        "last_year_rmse": 347.15174047983936,
+        "bar_rmse": 1791.6375464714101,
+        "bar_all_rmse": 1588.433389664348,
+        "n_ly": 22,
+        "n_bar": 22,
+        "n_bar_all": 28,
+        "holdout_tons": 20588.97
+      },
+      {
+        "origin": "Pulaski",
+        "last_year_rmse": 1016.4004459100527,
+        "bar_rmse": 1142.7418555221375,
+        "bar_all_rmse": 1274.363710880916,
+        "n_ly": 26,
+        "n_bar": 26,
+        "n_bar_all": 34,
+        "holdout_tons": 20478.86
+      },
+      {
+        "origin": "Miami",
+        "last_year_rmse": 191.88208012494786,
+        "bar_rmse": 1113.6719775474314,
+        "bar_all_rmse": 909.6639041668457,
+        "n_ly": 26,
+        "n_bar": 26,
+        "n_bar_all": 39,
+        "holdout_tons": 17918.66
+      },
+      {
+        "origin": "LaGrange",
+        "last_year_rmse": 206.65690883434198,
+        "bar_rmse": 908.5310785992103,
+        "bar_all_rmse": 784.2129559767648,
+        "n_ly": 29,
+        "n_bar": 29,
+        "n_bar_all": 39,
+        "holdout_tons": 17807.43
+      },
+      {
+        "origin": "Newton",
+        "last_year_rmse": 144.50117534422364,
+        "bar_rmse": 871.2825175011466,
+        "bar_all_rmse": 771.8827727450545,
+        "n_ly": 29,
+        "n_bar": 29,
+        "n_bar_all": 37,
+        "holdout_tons": 16538.69
+      },
+      {
+        "origin": "Washington",
+        "last_year_rmse": 222.20410245452055,
+        "bar_rmse": 1123.3390709899522,
+        "bar_all_rmse": 1097.7555324832153,
+        "n_ly": 21,
+        "n_bar": 21,
+        "n_bar_all": 22,
+        "holdout_tons": 16345.539999999999
+      },
+      {
+        "origin": "Fulton",
+        "last_year_rmse": 784.2654016657883,
+        "bar_rmse": 786.8600559978064,
+        "bar_all_rmse": 703.805051162725,
+        "n_ly": 28,
+        "n_bar": 28,
+        "n_bar_all": 35,
+        "holdout_tons": 13160.37
+      },
+      {
+        "origin": "Ripley",
+        "last_year_rmse": 122.78249420553945,
+        "bar_rmse": 1804.125473372846,
+        "bar_all_rmse": 1562.4975874484167,
+        "n_ly": 12,
+        "n_bar": 12,
+        "n_bar_all": 16,
+        "holdout_tons": 13066.04
+      },
+      {
+        "origin": "Sullivan",
+        "last_year_rmse": 151.4813789013229,
+        "bar_rmse": 1554.8787796862039,
+        "bar_all_rmse": 1447.5639645254594,
+        "n_ly": 13,
+        "n_bar": 13,
+        "n_bar_all": 15,
+        "holdout_tons": 12123.5
+      },
+      {
+        "origin": "Starke",
+        "last_year_rmse": 250.57035278002803,
+        "bar_rmse": 765.7482229084395,
+        "bar_all_rmse": 664.1465179473578,
+        "n_ly": 26,
+        "n_bar": 26,
+        "n_bar_all": 35,
+        "holdout_tons": 11506.22
+      },
+      {
+        "origin": "Parke",
+        "last_year_rmse": 127.95370254165236,
+        "bar_rmse": 751.3319431682077,
+        "bar_all_rmse": 692.7294553112555,
+        "n_ly": 17,
+        "n_bar": 17,
+        "n_bar_all": 20,
+        "holdout_tons": 9750.630000000001
+      },
+      {
+        "origin": "Rush",
+        "last_year_rmse": 575.8302693020266,
+        "bar_rmse": 758.0727791787936,
+        "bar_all_rmse": 685.9673176290494,
+        "n_ly": 18,
+        "n_bar": 18,
+        "n_bar_all": 22,
+        "holdout_tons": 9446.06
+      },
+      {
+        "origin": "Owen",
+        "last_year_rmse": 127.87386626174747,
+        "bar_rmse": 570.2240027526132,
+        "bar_all_rmse": 545.9847298658652,
+        "n_ly": 22,
+        "n_bar": 22,
+        "n_bar_all": 24,
+        "holdout_tons": 9428.85
+      },
+      {
+        "origin": "Carroll",
+        "last_year_rmse": 112.81726674878568,
+        "bar_rmse": 534.4333305896085,
+        "bar_all_rmse": 504.15224291269993,
+        "n_ly": 30,
+        "n_bar": 30,
+        "n_bar_all": 34,
+        "holdout_tons": 9214.0
+      },
+      {
+        "origin": "Tipton",
+        "last_year_rmse": 78.55310342146169,
+        "bar_rmse": 440.6545560633523,
+        "bar_all_rmse": 368.8783833666172,
+        "n_ly": 28,
+        "n_bar": 28,
+        "n_bar_all": 40,
+        "holdout_tons": 8429.09
+      },
+      {
+        "origin": "Pike",
+        "last_year_rmse": 121.95808337293595,
+        "bar_rmse": 916.5490211418196,
+        "bar_all_rmse": 794.1859848252485,
+        "n_ly": 12,
+        "n_bar": 12,
+        "n_bar_all": 16,
+        "holdout_tons": 8017.18
+      },
+      {
+        "origin": "Vermillion",
+        "last_year_rmse": 179.71780274384875,
+        "bar_rmse": 831.7781083068137,
+        "bar_all_rmse": 672.0118637742551,
+        "n_ly": 13,
+        "n_bar": 13,
+        "n_bar_all": 20,
+        "holdout_tons": 7657.48
+      },
+      {
+        "origin": "Brown",
+        "last_year_rmse": 283.5704152190422,
+        "bar_rmse": 401.982238919237,
+        "bar_all_rmse": 442.171600003895,
+        "n_ly": 16,
+        "n_bar": 16,
+        "n_bar_all": 21,
+        "holdout_tons": 6447.84
+      },
+      {
+        "origin": "Crawford",
+        "last_year_rmse": 169.78932385381844,
+        "bar_rmse": 493.70621115183275,
+        "bar_all_rmse": 458.94229956976426,
+        "n_ly": 19,
+        "n_bar": 19,
+        "n_bar_all": 22,
+        "holdout_tons": 6359.69
+      },
+      {
+        "origin": "Switzerland",
+        "last_year_rmse": 224.0346901430669,
+        "bar_rmse": 989.648122611709,
+        "bar_all_rmse": 933.0567247294349,
+        "n_ly": 8,
+        "n_bar": 8,
+        "n_bar_all": 9,
+        "holdout_tons": 5873.62
+      },
+      {
+        "origin": "Fountain",
+        "last_year_rmse": 97.74211523651967,
+        "bar_rmse": 589.6369819120827,
+        "bar_all_rmse": 489.3215832904207,
+        "n_ly": 11,
+        "n_bar": 11,
+        "n_bar_all": 16,
+        "holdout_tons": 4571.63
+      },
+      {
+        "origin": "Spencer",
+        "last_year_rmse": 217.39937410788468,
+        "bar_rmse": 650.4476232573236,
+        "bar_all_rmse": 581.7873943829159,
+        "n_ly": 8,
+        "n_bar": 8,
+        "n_bar_all": 10,
+        "holdout_tons": 4340.2300000000005
+      },
+      {
+        "origin": "Franklin",
+        "last_year_rmse": 1256.9328838761562,
+        "bar_rmse": 427.2645671649328,
+        "bar_all_rmse": 340.2804172263009,
+        "n_ly": 13,
+        "n_bar": 13,
+        "n_bar_all": 21,
+        "holdout_tons": 4158.4
+      },
+      {
+        "origin": "Martin",
+        "last_year_rmse": 54.64200040567085,
+        "bar_rmse": 224.78311982388016,
+        "bar_all_rmse": 191.80822928531137,
+        "n_ly": 24,
+        "n_bar": 24,
+        "n_bar_all": 33,
+        "holdout_tons": 3991.0
+      },
+      {
+        "origin": "Benton",
+        "last_year_rmse": 165.18462623514466,
+        "bar_rmse": 431.51566990798693,
+        "bar_all_rmse": 373.8651090100522,
+        "n_ly": 9,
+        "n_bar": 9,
+        "n_bar_all": 12,
+        "holdout_tons": 3513.32
+      },
+      {
+        "origin": "Perry",
+        "last_year_rmse": 107.31957570732378,
+        "bar_rmse": 414.8385823298087,
+        "bar_all_rmse": 378.69910822243736,
+        "n_ly": 10,
+        "n_bar": 10,
+        "n_bar_all": 12,
+        "holdout_tons": 2707.9
+      },
+      {
+        "origin": "Warren",
+        "last_year_rmse": 32.27018681605141,
+        "bar_rmse": 285.04695403830664,
+        "bar_all_rmse": 251.39843596859623,
+        "n_ly": 7,
+        "n_bar": 7,
+        "n_bar_all": 9,
+        "holdout_tons": 1562.42
+      },
+      {
+        "origin": "Union",
+        "last_year_rmse": 38.789301574875864,
+        "bar_rmse": 72.3041119553344,
+        "bar_all_rmse": 67.50368293043682,
+        "n_ly": 12,
+        "n_bar": 12,
+        "n_bar_all": 16,
+        "holdout_tons": 1063.18
+      },
+      {
+        "origin": "Ohio",
+        "last_year_rmse": 23.271448708664447,
+        "bar_rmse": 107.77404983101036,
+        "bar_all_rmse": 88.07004775188834,
+        "n_ly": 8,
+        "n_bar": 8,
+        "n_bar_all": 12,
+        "holdout_tons": 689.36
+      }
+    ]
+  },
+  "confirm_in_train": false,
+  "confirm_in_j": false,
+  "random_split": false,
+  "train_years": [
+    2021,
+    2022,
+    2023
+  ],
+  "holdout_years": [
+    2024
+  ],
+  "confirm_years": [
+    2025
+  ],
+  "origin_pop_cancels": true,
+  "last_year_beats_bar": true,
+  "fetch_meta": {
+    "n_rows": 15924,
+    "n_counties": 92,
+    "n_facilities": 116,
+    "xlsx": "data/raw/reporting_sw_quarterly_report_2025.xlsx",
+    "xlsx_sha256": "e4a8ece1b09c478498b9d55454b1700fbc2856ae2c30280d2e532777a94f2023",
+    "live_retrac_login": false,
+    "n_indiana_source_rows": 28034,
+    "n_out_of_state": 31965,
+    "n_zero_msw_source_rows": 12064,
+    "type_totals_tons": {
+      "Municipal Solid Waste": 52967573.73000037,
+      "Construction/Demolition": 6239801.169999994,
+      "Foundry": 3433001.9199999995,
+      "Coal Ash": 7491793.970000002,
+      "Flue Gas Desulfurization Waste": 9473724.160000002,
+      "Other Non-Municipal": 19193389.739999857,
+      "Alternate Daily Cover/Reuse": 5888085.070000005
+    },
+    "holdout_type_totals_tons": {
+      "Municipal Solid Waste": 10764794.559999991,
+      "Construction/Demolition": 1199634.7999999986,
+      "Foundry": 792418.1799999999,
+      "Coal Ash": 1538359.2100000002,
+      "Flue Gas Desulfurization Waste": 1798315.82,
+      "Other Non-Municipal": 3946388.8799999845,
+      "Alternate Daily Cover/Reuse": 1171483.9300000006
+    },
+    "holdout_pooled_tons": 21211395.379999977,
+    "holdout_msw_tons": 10764794.559999991,
+    "msw_share_holdout": 0.5075005376661836,
+    "lead_ton_col": "Municipal Solid Waste",
+    "n_cells": 15924
+  },
+  "msw_share_holdout": 0.5075005376661836,
+  "holdout_msw_tons": 10764794.559999991,
+  "holdout_pooled_tons": 21211395.379999977,
+  "origin_type_2024": [
+    {
+      "origin": "Marion",
+      "origin_key": "marion",
+      "pooled_tons": 3404326.4899999984,
+      "msw_tons": 2168254.4199999985,
+      "msw_share": 0.6369114203261977,
+      "ccr_share": 0.0,
+      "top_type": "Municipal Solid Waste",
+      "top_type_share": 0.6369114203261977,
+      "top_facility_id": "49-01",
+      "top_facility_xlsx_name": "South Side Landfill",
+      "top_facility_gis_name": "Southside Landfill Incorporated",
+      "top_facility_gis_type": "Municipal Solid Waste Landfill",
+      "top_facility_share": 0.2904224265516908,
+      "types": {
+        "Municipal Solid Waste": 2168254.4199999985,
+        "Construction/Demolition": 361693.0499999999,
+        "Foundry": 1710.9300000000003,
+        "Coal Ash": 0.0,
+        "Flue Gas Desulfurization Waste": 0.0,
+        "Other Non-Municipal": 872307.29,
+        "Alternate Daily Cover/Reuse": 360.8
+      },
+      "next_git": "Real MSW volume. Not a county clone."
+    },
+    {
+      "origin": "Lake",
+      "origin_key": "lake",
+      "pooled_tons": 2165374.8799999994,
+      "msw_tons": 1144844.8899999997,
+      "msw_share": 0.5287051681323651,
+      "ccr_share": 0.0,
+      "top_type": "Municipal Solid Waste",
+      "top_type_share": 0.5287051681323651,
+      "top_facility_id": "45-29",
+      "top_facility_xlsx_name": "US Steel Gary Works RWS 1",
+      "top_facility_gis_name": "US Steel Gary Works Nonmunicipal SW LF",
+      "top_facility_gis_type": "Non-Municipal Solid Waste Landfill",
+      "top_facility_share": 0.3335508168451645,
+      "types": {
+        "Municipal Solid Waste": 1144844.8899999997,
+        "Construction/Demolition": 11998.210000000001,
+        "Foundry": 722262.5599999999,
+        "Coal Ash": 0.0,
+        "Flue Gas Desulfurization Waste": 0.0,
+        "Other Non-Municipal": 141326.60000000003,
+        "Alternate Daily Cover/Reuse": 144942.62
+      },
+      "next_git": "Real MSW volume. Not a county clone."
+    },
+    {
+      "origin": "Porter",
+      "origin_key": "porter",
+      "pooled_tons": 1581567.9200000002,
+      "msw_tons": 403097.10000000003,
+      "msw_share": 0.25487182365206296,
+      "ccr_share": 0.20873839550311565,
+      "top_type": "Other Non-Municipal",
+      "top_type_share": 0.5257321987158161,
+      "top_facility_id": "64-10",
+      "top_facility_xlsx_name": "Cleveland-Cliffs LLC -Burns Harbor - Deerfield Storage Facility",
+      "top_facility_gis_name": "Cleveland-Cliffs LLC",
+      "top_facility_gis_type": "Restricted Waste Site Type I",
+      "top_facility_share": 0.3961912492509332,
+      "types": {
+        "Municipal Solid Waste": 403097.10000000003,
+        "Construction/Demolition": 2115.3299999999995,
+        "Foundry": 0.0,
+        "Coal Ash": 330133.95,
+        "Flue Gas Desulfurization Waste": 0.0,
+        "Other Non-Municipal": 831481.18,
+        "Alternate Daily Cover/Reuse": 14740.360000000002
+      },
+      "next_git": "Different object. Not a county clone."
+    },
+    {
+      "origin": "Gibson",
+      "origin_key": "gibson",
+      "pooled_tons": 1540946.05,
+      "msw_tons": 18916.859999999997,
+      "msw_share": 0.012276133872435051,
+      "ccr_share": 0.978415175534536,
+      "top_type": "Flue Gas Desulfurization Waste",
+      "top_type_share": 0.9289183096319303,
+      "top_facility_id": "26-06",
+      "top_facility_xlsx_name": "Gibson Generating Station RWS 1 South Landfill",
+      "top_facility_gis_name": "Gibson Generating Station RWS I South Landfill",
+      "top_facility_gis_type": "Restricted Waste Site Type I",
+      "top_facility_share": 0.978415175534536,
+      "types": {
+        "Municipal Solid Waste": 18916.859999999997,
+        "Construction/Demolition": 8446.630000000001,
+        "Foundry": 0.0,
+        "Coal Ash": 76272.0,
+        "Flue Gas Desulfurization Waste": 1431413.0,
+        "Other Non-Municipal": 5897.5599999999995,
+        "Alternate Daily Cover/Reuse": 0.0
+      },
+      "next_git": "Already locked. Footnote."
+    },
+    {
+      "origin": "Vermillion",
+      "origin_key": "vermillion",
+      "pooled_tons": 770947.34,
+      "msw_tons": 9003.01,
+      "msw_share": 0.011677853379713329,
+      "ccr_share": 0.17249167757683684,
+      "top_type": "Alternate Daily Cover/Reuse",
+      "top_type_share": 0.7667229255891849,
+      "top_facility_id": "83-12",
+      "top_facility_xlsx_name": "Cayuga Landfill",
+      "top_facility_gis_name": "Cayuga RWS I",
+      "top_facility_gis_type": "Restricted Waste Site Type I",
+      "top_facility_share": 0.9396465392824367,
+      "types": {
+        "Municipal Solid Waste": 9003.01,
+        "Construction/Demolition": 2275.53,
+        "Foundry": 0.0,
+        "Coal Ash": 51144.0,
+        "Flue Gas Desulfurization Waste": 81838.0,
+        "Other Non-Municipal": 35583.8,
+        "Alternate Daily Cover/Reuse": 591103.0
+      },
+      "next_git": "Not a repo. Type I at Cayuga RWS I, ADC-labeled, not Gibson FGD."
+    },
+    {
+      "origin": "Hamilton",
+      "origin_key": "hamilton",
+      "pooled_tons": 707352.7400000003,
+      "msw_tons": 468739.38000000035,
+      "msw_share": 0.6626670874279785,
+      "ccr_share": 0.0,
+      "top_type": "Municipal Solid Waste",
+      "top_type_share": 0.6626670874279785,
+      "top_facility_id": "06-06",
+      "top_facility_xlsx_name": "Boone County Resource Recovery Systems Transfer Station",
+      "top_facility_gis_name": "Boone County Resource Recovery Systems Transfer Station",
+      "top_facility_gis_type": "Transfer Station",
+      "top_facility_share": 0.2946925744572643,
+      "types": {
+        "Municipal Solid Waste": 468739.38000000035,
+        "Construction/Demolition": 45956.25,
+        "Foundry": 1395.31,
+        "Coal Ash": 0.0,
+        "Flue Gas Desulfurization Waste": 0.0,
+        "Other Non-Municipal": 176427.87999999998,
+        "Alternate Daily Cover/Reuse": 14833.919999999998
+      },
+      "next_git": "Real MSW volume. Not a county clone."
+    },
+    {
+      "origin": "Elkhart",
+      "origin_key": "elkhart",
+      "pooled_tons": 684880.01,
+      "msw_tons": 514021.5,
+      "msw_share": 0.7505278187342627,
+      "ccr_share": 0.0,
+      "top_type": "Municipal Solid Waste",
+      "top_type_share": 0.7505278187342627,
+      "top_facility_id": "20-04",
+      "top_facility_xlsx_name": "Elkhart County Landfill",
+      "top_facility_gis_name": "Elkhart County Landfill",
+      "top_facility_gis_type": "Municipal Solid Waste Landfill",
+      "top_facility_share": 0.3849109422831599,
+      "types": {
+        "Municipal Solid Waste": 514021.5,
+        "Construction/Demolition": 78756.03,
+        "Foundry": 0.0,
+        "Coal Ash": 0.0,
+        "Flue Gas Desulfurization Waste": 0.0,
+        "Other Non-Municipal": 70595.22,
+        "Alternate Daily Cover/Reuse": 21507.260000000002
+      },
+      "next_git": "Real MSW volume. Not a county clone."
+    },
+    {
+      "origin": "Allen",
+      "origin_key": "allen",
+      "pooled_tons": 624663.9199999998,
+      "msw_tons": 471970.45999999985,
+      "msw_share": 0.7555590212413741,
+      "ccr_share": 0.0,
+      "top_type": "Municipal Solid Waste",
+      "top_type_share": 0.7555590212413741,
+      "top_facility_id": "02-02",
+      "top_facility_xlsx_name": "National Serv-All Landfill",
+      "top_facility_gis_name": "National Serv All Landfill",
+      "top_facility_gis_type": "Municipal Solid Waste Landfill",
+      "top_facility_share": 0.5701317117851149,
+      "types": {
+        "Municipal Solid Waste": 471970.45999999985,
+        "Construction/Demolition": 71893.05,
+        "Foundry": 1562.8,
+        "Coal Ash": 0.0,
+        "Flue Gas Desulfurization Waste": 0.0,
+        "Other Non-Municipal": 73323.95999999999,
+        "Alternate Daily Cover/Reuse": 5913.65
+      },
+      "next_git": "Real MSW volume. Not a county clone."
+    },
+    {
+      "origin": "Tippecanoe",
+      "origin_key": "tippecanoe",
+      "pooled_tons": 480835.55000000005,
+      "msw_tons": 379552.78,
+      "msw_share": 0.7893608948007276,
+      "ccr_share": 0.0,
+      "top_type": "Municipal Solid Waste",
+      "top_type_share": 0.7893608948007276,
+      "top_facility_id": "12-03",
+      "top_facility_xlsx_name": "Walnut Creek Landfill",
+      "top_facility_gis_name": "Walnut Creek Landfill",
+      "top_facility_gis_type": "Municipal Solid Waste Landfill",
+      "top_facility_share": 0.2534480447629132,
+      "types": {
+        "Municipal Solid Waste": 379552.78,
+        "Construction/Demolition": 41321.740000000005,
+        "Foundry": 0.0,
+        "Coal Ash": 0.0,
+        "Flue Gas Desulfurization Waste": 0.0,
+        "Other Non-Municipal": 59935.56999999999,
+        "Alternate Daily Cover/Reuse": 25.46
+      },
+      "next_git": "Real MSW volume. Not a county clone."
+    },
+    {
+      "origin": "Floyd",
+      "origin_key": "floyd",
+      "pooled_tons": 448110.64999999997,
+      "msw_tons": 70316.45999999999,
+      "msw_share": 0.15691762737618487,
+      "ccr_share": 0.8086507205307439,
+      "top_type": "Coal Ash",
+      "top_type_share": 0.8086507205307439,
+      "top_facility_id": "22-01",
+      "top_facility_xlsx_name": "Gallagher Landfill RWS 1",
+      "top_facility_gis_name": "Gallagher Landfill RWS I",
+      "top_facility_gis_type": "Restricted Waste Site Type I",
+      "top_facility_share": 0.8086507205307439,
+      "types": {
+        "Municipal Solid Waste": 70316.45999999999,
+        "Construction/Demolition": 15087.199999999999,
+        "Foundry": 0.0,
+        "Coal Ash": 362365.0,
+        "Flue Gas Desulfurization Waste": 0.0,
+        "Other Non-Municipal": 341.99,
+        "Alternate Daily Cover/Reuse": 0.0
+      },
+      "next_git": "Not a repo. Footnote to Gibson: Gallagher RWS I coal ash."
+    },
+    {
+      "origin": "Sullivan",
+      "origin_key": "sullivan",
+      "pooled_tons": 444983.06,
+      "msw_tons": 11925.019999999999,
+      "msw_share": 0.02679881791455162,
+      "ccr_share": 0.9581375974177534,
+      "top_type": "Flue Gas Desulfurization Waste",
+      "top_type_share": 0.5908022655963577,
+      "top_facility_id": "77-04",
+      "top_facility_xlsx_name": "Merom Generating Station RWS 1",
+      "top_facility_gis_name": "Merom Generating Station RWS I",
+      "top_facility_gis_type": "Restricted Waste Site Type I",
+      "top_facility_share": 0.963829948942326,
+      "types": {
+        "Municipal Solid Waste": 11925.019999999999,
+        "Construction/Demolition": 3324.25,
+        "Foundry": 28.0,
+        "Coal Ash": 163458.0,
+        "Flue Gas Desulfurization Waste": 262897.0,
+        "Other Non-Municipal": 3313.7900000000004,
+        "Alternate Daily Cover/Reuse": 37.0
+      },
+      "next_git": "Not a repo. Gibson-shaped CCR at Merom RWS I."
+    },
+    {
+      "origin": "St. Joseph",
+      "origin_key": "stjoseph",
+      "pooled_tons": 428236.27,
+      "msw_tons": 306133.21,
+      "msw_share": 0.7148698777896604,
+      "ccr_share": 0.0006795314184854076,
+      "top_type": "Municipal Solid Waste",
+      "top_type_share": 0.7148698777896604,
+      "top_facility_id": "71-04",
+      "top_facility_xlsx_name": "GREEN TECH TRANSFER & RECYCLING",
+      "top_facility_gis_name": "Green Tech Transfer & Recycling",
+      "top_facility_gis_type": "Transfer Station",
+      "top_facility_share": 0.28508414291951495,
+      "types": {
+        "Municipal Solid Waste": 306133.21,
+        "Construction/Demolition": 21503.870000000003,
+        "Foundry": 0.0,
+        "Coal Ash": 0.0,
+        "Flue Gas Desulfurization Waste": 291.0,
+        "Other Non-Municipal": 57480.88999999998,
+        "Alternate Daily Cover/Reuse": 42827.299999999996
+      },
+      "next_git": "Real MSW volume. Not a county clone."
+    }
+  ],
+  "msw_assignment_ratio": 3.2188248917384352,
+  "parent_assignment_ratio": 2.5570741156394607,
+  "cell_win_remaining": 1.4249963244859452,
+  "cell_win_gone_pct": 0.0
+}

@@ -1,0 +1,11 @@
+{
+  "engine": "graphforge",
+  "github": "martialsystems/graphforge",
+  "track": "main",
+  "remote": "origin",
+  "min_version": "0.6.0",
+  "policy": "report_only",
+  "local_candidates": ["~/graphforge"],
+  "require_product_laws": true,
+  "note": "MSW-only last-year research tripwire. Laws that refuse: Stage 0 before live; two answers not averaged; README missing MSW share and parent cell-win disappearance; restamp of 5800fc3; overwrite of frozen logs/in_live; claim bans (casualties, climate attribution, population-at-risk, logistics optimized, truck routing, next-year Gibson total). Fixture RMSE and figure styling stay on pytest and vbd_gate. Verify-before-done is the finish gate."
+}
