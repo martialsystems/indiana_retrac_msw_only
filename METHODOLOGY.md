@@ -78,7 +78,7 @@ One table, not a model. Parent’s top 12 origins, 2024 pooled tons by type and 
 ## Figures
 
 1. Holdout scatter: last year and the bar vs observed MSW tons on the intersection, 1:1. Caption: tons of error, not a landfill siting.
-2. Per-county RMSE bars for the largest MSW origins. Caption: county error, not a truck path.
+2. Two-answer RMSE bars. Panel A: cell assignment. Panel B: origin-quarter totals. Caption: two answers; do not average.
 
 Two figures max.
 

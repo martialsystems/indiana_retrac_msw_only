@@ -14,9 +14,9 @@ Holdout n=3,318 origin-facility-quarter MSW cells (2024 Q1 through Q4). Train: 2
 
 Figure 1. Holdout MSW tons. Last year RMSE 3,151.5 vs mileage-plus-population 10,144.3. Tons of error, not a landfill siting.
 
-![Figure 2. Largest-origin RMSE](logs/in_live/rmse_bars.png)
+![Figure 2. Two-answer RMSE](logs/in_live/rmse_bars.png)
 
-Figure 2. Holdout RMSE in tons. Largest origin counties on the MSW object. County error, not a truck path.
+Figure 2. Two answers. Do not average. Panel A: cell assignment RMSE, last year 3,151.5 vs mileage-plus-population 10,144.3. Panel B: origin-quarter total RMSE, last year 6,769.3 vs bar 0.0.
 
 ## Live skill (held-out quarters)
 
