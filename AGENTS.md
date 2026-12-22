@@ -1,6 +1,6 @@
 # Agent notes: indiana_retrac_msw_only
 
-Public GitHub. MIT. Question: Do last year’s municipal solid waste county-to-facility shipments beat a mileage-plus-population assignment on held-out quarters?
+Public GitHub. MITNC-1.0. Question: Do last year’s municipal solid waste county-to-facility shipments beat a mileage-plus-population assignment on held-out quarters?
 
 Live lock `19ac5fa`. Parent science lock `5800fc3` is a statewide pooled citation only. Do not restamp it. Do not touch that git. Gibson science lock `c89de5b` stays pooled Gibson-origin. Do not start inbound-host there. Do not start inbound-host here. `indiana_research_console` stays empty. Winter Pages stay off.
 
